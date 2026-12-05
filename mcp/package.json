@@ -5,7 +5,7 @@
   "description": "FerrVault MCP servers: workspace root",
   "license": "MPL-2.0",
   "type": "module",
-  "packageManager": "pnpm@12.25.0+sha512.5ae84b4f20b22cdce716e887766b1bf019275115c85ea9bb668b788af35c100ce737d07ad427f1425a47c165ec8500c6635cfb68f9eeb71691dc885d4800ddf1",
+  "packageManager": "pnpm@12.26.0+sha512.5b4e5e08e703dcbc8bfe091e747d1cf70b3449d96da39137b050cb4904f3eaa4ce3cf9e45fb09a3290a64f03d8e8b370f95b90ef9a937fd00fb39f83348345a9",
   "engines": {
     "node": ">=22.0.0",
     "pnpm": ">=12.0.0"
