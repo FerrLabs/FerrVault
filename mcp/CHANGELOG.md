@@ -4,6 +4,12 @@ All notable changes to `ferrvault-mcp` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [11.0.13] - 2026-12-08
+
+### Bug Fixes
+
+- fix(mcp): drop --offline from image pnpm install (#407)
+
 ## [11.0.12] - 2026-11-29
 
 ### Bug Fixes
