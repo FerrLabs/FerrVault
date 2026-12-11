@@ -13,7 +13,7 @@ jobs:
       contents: read
       pull-requests: write
     name: CI
-    uses: FerrLabs/.github/.github/workflows/reusable-ci-go.yml@47ce918cb6fcd25f410d6e8155cba963d660a13f # main
+    uses: FerrLabs/.github/.github/workflows/reusable-ci-go.yml@949fd6f33b1e34ca9626d4f5a51b4bc93399cd68 # main
     with:
       build-paths: ./cmd/...
       enable-sonar: true
@@ -24,21 +24,21 @@ jobs:
     name: Kani
     permissions:
       contents: read
-    uses: FerrLabs/.github/.github/workflows/reusable-kani.yml@ca4906e7dbab75e0ea8129a3f9a3a68cb722c2a0 # main
+    uses: FerrLabs/.github/.github/workflows/reusable-kani.yml@949fd6f33b1e34ca9626d4f5a51b4bc93399cd68 # main
 
   title:
     name: PR title
     if: github.event_name == 'pull_request'
     permissions:
       pull-requests: read
-    uses: FerrLabs/.github/.github/workflows/reusable-pr-title.yml@07161dd70bbe4e29afcb52015c65154751e133be # main
+    uses: FerrLabs/.github/.github/workflows/reusable-pr-title.yml@949fd6f33b1e34ca9626d4f5a51b4bc93399cd68 # main
 
   security:
     name: Secrets + CVE
     permissions:
       contents: read
       security-events: write
-    uses: FerrLabs/.github/.github/workflows/reusable-security-scan.yml@07161dd70bbe4e29afcb52015c65154751e133be # main
+    uses: FerrLabs/.github/.github/workflows/reusable-security-scan.yml@949fd6f33b1e34ca9626d4f5a51b4bc93399cd68 # main
     with:
       run-on-private: true
     secrets: inherit
@@ -48,7 +48,7 @@ jobs:
     if: always()
     needs: [ci, kani, title, security]
     permissions: {}
-    uses: FerrLabs/.github/.github/workflows/reusable-all-passed.yml@07161dd70bbe4e29afcb52015c65154751e133be # main
+    uses: FerrLabs/.github/.github/workflows/reusable-all-passed.yml@949fd6f33b1e34ca9626d4f5a51b4bc93399cd68 # main
     with:
       needs: ${{ toJSON(needs) }}
       must-run: ${{ github.event_name == 'pull_request' && 'title' || '' }}
