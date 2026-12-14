@@ -58,6 +58,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: echo "$GH_TOKEN" | helm registry login ghcr.io -u ${{ github.actor }} --password-stdin
-      - uses: FerrLabs/FerrFlow@971f40f57c74991c4b7c281ae0551ca099603423 # v7.37.7
+      - uses: FerrLabs/FerrFlow@0ba691ebaf4b0639dc29490cc27d051fe1a3fe91 # v7.37.8
         with:
           mode: publish
