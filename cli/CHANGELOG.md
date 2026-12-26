@@ -4,6 +4,12 @@ All notable changes to `ferrvault-cli` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.1.2] - 2026-12-26
+
+### Bug Fixes
+
+- fix(cli): unbreak Check CLI on rustls 0.23.48 deprecation (#431)
+
 ## [1.1.1] - 2026-11-28
 
 ### Bug Fixes
