@@ -4,6 +4,12 @@ All notable changes to `ferrvault-cli` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.1.3] - 2026-12-26
+
+### Bug Fixes
+
+- fix(deps): update rust crate rpassword to v8 (#429)
+
 ## [1.1.2] - 2026-12-26
 
 ### Bug Fixes
