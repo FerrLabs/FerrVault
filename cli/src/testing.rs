@@ -5,7 +5,7 @@ use tokio::io::{AsyncReadExt, AsyncWriteExt};
 use tokio::net::TcpListener;
 
 pub fn http_client() -> reqwest::Client {
-    rustls::crypto::CryptoProvider::install_default(rustls::crypto::ring::default_provider()).ok();
+    rustls::crypto::CryptoProvider::install_default(crate::tls::ring_provider()).ok();
     reqwest::Client::builder().build().unwrap()
 }
 
