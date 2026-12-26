@@ -4,6 +4,12 @@ All notable changes to `ferrvault-operator` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/). Releases are cut automatically from conventional commits by [FerrFlow](https://ferrflow.com).
 
+## [7.0.5] - 2026-12-26
+
+### Bug Fixes
+
+- fix(deps): update rust crate zbus-secret-service-keyring-store to v2 (#426)
+
 ## [7.0.4] - 2026-12-26
 
 ### Bug Fixes
