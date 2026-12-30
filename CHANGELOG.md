@@ -4,6 +4,30 @@ All notable changes to `ferrvault-operator` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/). Releases are cut automatically from conventional commits by [FerrFlow](https://ferrflow.com).
 
+## [7.0.6] - 2026-12-30
+
+### Bug Fixes
+
+- fix(cli): bump zbus to clear RUSTSEC-2026-0740 (#435)
+
+## [7.0.5] - 2026-12-26
+
+### Bug Fixes
+
+- fix(deps): update rust crate zbus-secret-service-keyring-store to v2 (#426)
+
+## [7.0.4] - 2026-12-26
+
+### Bug Fixes
+
+- fix(deps): update rust crate rpassword to v8 (#429)
+
+## [7.0.3] - 2026-12-26
+
+### Bug Fixes
+
+- fix(cli): unbreak Check CLI on rustls 0.23.48 deprecation (#431)
+
 ## [7.0.2] - 2026-12-10
 
 ### Bug Fixes
