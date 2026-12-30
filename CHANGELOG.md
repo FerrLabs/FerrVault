@@ -4,6 +4,12 @@ All notable changes to `ferrvault-operator` will be documented here.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/). Releases are cut automatically from conventional commits by [FerrFlow](https://ferrflow.com).
 
+## [7.0.6] - 2026-12-30
+
+### Bug Fixes
+
+- fix(cli): bump zbus to clear RUSTSEC-2026-0740 (#435)
+
 ## [7.0.5] - 2026-12-26
 
 ### Bug Fixes
