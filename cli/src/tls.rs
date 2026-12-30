@@ -9,7 +9,7 @@ use reqwest::{Client, Identity};
 use rustls::DigitallySignedStruct;
 use rustls::client::WebPkiServerVerifier;
 use rustls::client::danger::{HandshakeSignatureValid, ServerCertVerified, ServerCertVerifier};
-use rustls::crypto::ring::default_provider;
+use rustls::crypto::CryptoProvider;
 use rustls::pki_types::{CertificateDer, ServerName, UnixTime};
 use rustls::{ClientConfig, RootCertStore, SignatureScheme};
 use sha2::{Digest, Sha256};
@@ -24,6 +24,11 @@ pub struct TlsOptions<'a> {
     pub insecure_skip_verify: bool,
 }
 
+#[allow(deprecated)]
+pub fn ring_provider() -> CryptoProvider {
+    rustls::crypto::ring::default_provider()
+}
+
 pub fn build_client(opts: &TlsOptions<'_>) -> Result<Client> {
     if opts.insecure_skip_verify {
         eprintln!(
@@ -31,8 +36,8 @@ pub fn build_client(opts: &TlsOptions<'_>) -> Result<Client> {
         );
     }
 
-    rustls::crypto::CryptoProvider::install_default(default_provider()).ok();
-    let provider = Arc::new(default_provider());
+    rustls::crypto::CryptoProvider::install_default(ring_provider()).ok();
+    let provider = Arc::new(ring_provider());
 
     let mut roots = RootCertStore::empty();
     roots
