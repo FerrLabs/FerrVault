@@ -214,8 +214,8 @@ importers:
   packages/ferrvault-mcp:
     dependencies:
       '@ferrlabs/mcp-core':
-        specifier: ^10.19.1
-        version: 10.19.1(zod@4.6.7)
+        specifier: ^10.20.1
+        version: 10.20.1(zod@4.6.7)
       zod:
         specifier: ^4.3.6
         version: 4.6.7
@@ -399,8 +399,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@ferrlabs/mcp-core@10.19.1':
-    resolution: {integrity: sha512-T0ehfEoDrR8HXAIEhwYPez2hzQCLSkLMmg5mjdhB3LAgwLfMCB02/+ErZ0FnHUWKB8kk85O1GoI2HZUehWs4Ig==}
+  '@ferrlabs/mcp-core@10.20.1':
+    resolution: {integrity: sha512-eoZSmq66PehTzKGhqSWnZ1TUehPA2ebM8oSeI6GJWEdVpqHSAE8KxN2IKGvnvxKt4DrzpirHrZILrXNmXKZusg==}
     engines: {node: '>=22.0.0'}
 
   '@hono/node-server@2.1.5':
@@ -1431,7 +1431,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@ferrlabs/mcp-core@10.19.1(zod@4.6.7)':
+  '@ferrlabs/mcp-core@10.20.1(zod@4.6.7)':
     dependencies:
       '@modelcontextprotocol/sdk': 1.32.1(zod@4.6.7)
     transitivePeerDependencies:
